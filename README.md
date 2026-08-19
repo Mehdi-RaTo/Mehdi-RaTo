@@ -10,4 +10,4 @@ Full-stack development with experience in backend services, web applications, mo
 
 **Frameworks & Tools:** .NET, Unity, React, Next.js, React Native, Laravel, PWA
 
-**Databases:** MSSQL, MySQL, Realm
+**Databases:** MSSQL, MySQL, Mongodb, Realm
